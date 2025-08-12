@@ -1,0 +1,4 @@
+gemini-chatbot/
+.env
+__pycache__/
+*.pyc
